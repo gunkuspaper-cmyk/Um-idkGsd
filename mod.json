@@ -1,0 +1,79 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "yourname.progress-detected",
+	"name": "Progress Detected",
+	"version": "v1.0.0",
+	"developer": "yourname",
+	"description": "New best? Progress detected... then launched into the sky and killed.",
+	"resources": {
+		"files": [
+			"resources/*.mp3"
+		]
+	},
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"default": true,
+			"name": "Enabled",
+			"description": "Turn the whole thing on or off."
+		},
+		"freeze": {
+			"type": "bool",
+			"default": true,
+			"name": "Freeze During Intro",
+			"description": "Freezes the game while \"Progress detected\" plays (it's ~8 seconds long, so you'd probably die otherwise)."
+		},
+		"intro-length": {
+			"type": "float",
+			"default": 8.3,
+			"min": 0.5,
+			"max": 30.0,
+			"name": "Intro Length (sec)",
+			"description": "How long to wait before the second sound and launch. Change this if you swap the audio file."
+		},
+		"skill-check": {
+			"type": "bool",
+			"default": true,
+			"name": "Skill Check",
+			"description": "After the intro, tap in time to survive. Miss it and you get launched and killed."
+		},
+		"skill-min": {
+			"type": "float",
+			"default": 1.0,
+			"min": 0.2,
+			"max": 10.0,
+			"name": "Skill Check Min Time (sec)",
+			"description": "Shortest possible time to tap."
+		},
+		"skill-max": {
+			"type": "float",
+			"default": 4.0,
+			"min": 0.2,
+			"max": 10.0,
+			"name": "Skill Check Max Time (sec)",
+			"description": "Longest possible time to tap. The time each check is random between min and max."
+		},
+		"skill-speed": {
+			"type": "float",
+			"default": 0.0,
+			"min": 0.0,
+			"max": 1.0,
+			"name": "Game Speed During Check",
+			"description": "0 = game paused during the skill check, 1 = normal speed. Something like 0.1 is slow-mo."
+		},
+		"volume": {
+			"type": "float",
+			"default": 1.0,
+			"min": 0.0,
+			"max": 1.0,
+			"name": "Volume",
+			"description": "Volume of both sounds."
+		}
+	}
+}
